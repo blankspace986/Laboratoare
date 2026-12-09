@@ -1,0 +1,7 @@
+stil.css -> inlocuite cu culori
+link si in melodii.html, filme.html catre stil.css
+vedeti cum functioneaza melodii
+modificati melodii astfel incat author -> cantaret. adaugati textier si compozitor 
+continutul din filme.html, vedeti cum functioneaza
+adaugati coloana regizor
+bonus -> adaugati sortare dupa regizor

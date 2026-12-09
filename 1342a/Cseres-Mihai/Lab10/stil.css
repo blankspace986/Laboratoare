@@ -1,0 +1,45 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fdfaf0;
+  margin: 20px;
+}
+
+h1 {
+  color: #4b0082;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  border: 1px solid #c8b89a;
+  padding: 6px 12px;
+  text-align: left;
+}
+
+th {
+  background-color: #4b0082;
+  color: #ffffff;
+}
+
+tr:nth-child(even) {
+  background-color: #f3ead8; /* rânduri alternante („zebra”) */
+}
+
+button {
+  background-color: #f5e1b9;
+  border: 1px solid #bfa77a;
+  border-radius: 4px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e8cd96;
+}
+
+.eroare {
+  color: #c62828;
+}
